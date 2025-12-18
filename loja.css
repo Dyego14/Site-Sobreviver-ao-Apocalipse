@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111;
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin: 40px 0; /* espaço entre os parágrafos */
+    color: #00ff88;
+
+    border: 2px solid #00ff88;
+    padding: 10px 15px;
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0.3);
+
+}
+
+p {
+    text-align: center;
+    margin: 40px 0; /* espaço entre os parágrafos */
+    color: #00ff88;
+
+    border: 2px solid #00ff88;
+    padding: 10px 15px;
+    border-radius: 5px
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+h3{
+
+    text-align: center;
+    color: #00ff88;
+
+}
+
+
+
+
+
+
+
+/* Container das imagens */
+.item {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 5 imagens por linha */
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* Todas as imagens com mesmo tamanho */
+.item img {
+    width: 100%;
+    height: 200px;        /* altura fixa */
+    object-fit: contain;   /* NÃO corta a imagem */
+    border-radius: 10px;
+    border: 2px solid #00ff88;
+}
+
+
+
+/* botões*/
+
+.botoes {
+    display: flex;
+    gap: 10px;              /* espaço entre os botões */
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.botoes button,
+.botoes .botao {
+    
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* estilos opcionais */
+.comprar {
+    background-color:#00ff88;
+    color: black;
+}
+
+.trocar {
+    background-color: #00ff88;
+    color: black;
+}
+
+
+
+.emcima {
+    display: flex;
+    justify-content: center; /* horizontal */
+    text-align: center;
+    gap: 15px; /* espaço entre os botões */
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-bottom: 10px;
+    background-color: #00ff88;
+    color: #000;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faça Seu Registro!</title>
+    <link rel="stylesheet" href="formulario.css">
+</head>
+
+<body>
+
+<div class="cima">
+    <a href="index.html" class="botao">Inicio!</a>
+    <a href="loja.html" class="botao">Loja de itens!</a>
+    <a href="informacao.html" class="botao">Informações!</a>
+</div>
+
+<div class="container">
+    <h2>Adicione seus Dados!</h2>
+
+    <form action="obrigado.html" method="get">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <label for="idade">Idade:</label><br>
+        <input type="number" id="idade" name="idade" min="0" max="120" required><br><br>
+
+        <label for="situacao">Você está em grupo ou sozinho?</label><br>
+        <input type="text" id="situacao" name="situacao" required><br><br>
+
+        <label for="quantidade">Quantas pessoas estão com você?</label><br>
+        <input type="number" id="quantidade" name="quantidade" min="1"><br><br>
+
+        <label for="itens">Itens importantes:</label><br>
+        <input type="text" id="itens" name="itens"><br><br>
+
+        <label for="localizacao">Sua localização atual:</label><br>
+        <input type="text" id="localizacao" name="localizacao" required><br><br>
+
+        <label for="contato_zumbi">Teve contato com zumbi?</label><br>
+        <input type="text" id="contato_zumbi" name="contato_zumbi" required><br><br>
+
+        <label for="profissao">Sua profissão / especialização:</label><br>
+        <input type="text" id="profissao" name="profissao"><br><br>
+
+        <label for="telefone">Telefone:</label><br>
+        <input type="tel" id="telefone" name="telefone" required><br><br>
+
+        <label for="mensagem">Mensagem importante:</label><br>
+        <textarea id="mensagem" name="mensagem" rows="4"></textarea><br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+</div>
+
+</body>
+
+
+
+
+
+</html>

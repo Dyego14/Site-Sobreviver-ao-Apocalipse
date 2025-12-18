@@ -1,0 +1,175 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: 'Arial', Helvetica, sans-serif;
+    background-color: #111; /* escuro para tema apocalipse */
+    color: #fff;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container principal */
+.container {
+    text-align: center;
+    max-width: 1000px;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+/* Título principal */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #00ff88; /* verde neon para destaque */
+    text-shadow: 1px 1px 5px #000;
+
+    border: 2px solid #00ff88; /* cria a borda do retângulo */
+    padding: 10px 15px;         /* espaço interno para não encostar na borda */
+    border-radius: 5px;         /* cantos arredondados (opcional) */
+    background-color: rgba(0, 0, 0, 0.3); /* fundo semi-transparente (opcional) */
+}
+
+/* Parágrafos */
+p {
+    font-size: 1.1rem;
+    color: #00ff88; /* verde neon para destaque */
+    text-shadow: 1px 1px 5px #000;
+    margin-bottom: 15px;
+
+    border: 2px solid #00ff88; /* cria a borda do retângulo */
+    padding: 10px 15px;         /* espaço interno para não encostar na borda */
+    border-radius: 5px;         /* cantos arredondados (opcional) */
+    background-color: rgba(0, 0, 0, 0.3); /* fundo semi-transparente (opcional) */
+}
+
+/* Topo: imagem + contador */
+.topo {
+    display: flex;              /* Alinha horizontalmente */
+    justify-content: center;    /* Centraliza horizontalmente */
+    align-items: center;        /* Alinha verticalmente */
+    gap: 40px;                  /* Espaço entre imagem e contador */
+    margin-bottom: 30px;
+}
+
+/* Imagem principal */
+.topo img {
+    max-width: 400px;
+    height: auto;
+    border: 2px solid #00ff88;
+    border-radius: 10px;
+}
+
+/* Contador */
+.contador {
+    text-align: center;
+    color: #00ff88;
+}
+
+.contador h2 {
+    margin-bottom: 10px;
+}
+
+#contador {
+    font-size: 3rem;
+    font-weight: bold;
+    display: block;
+    animation: pulse 1s infinite;
+}
+
+/* Efeito de pulso do contador */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* Galeria de pontos */
+.imagens-pontos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.imagens-pontos img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid #00ff88;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Efeito hover nas imagens */
+.imagens-pontos img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ff88;
+}
+
+/* Botão de cadastro */
+.botao {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-bottom: 20px;
+    background-color: #00ff88;
+    color: #000;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Hover no botão */
+.botao:hover {
+    background-color: #00cc6a;
+    transform: scale(1.05);
+}
+
+/* Subtítulos */
+h2 {
+    margin: 20px 0 10px 0;
+    color: #00ff88;
+
+    border: 2px solid #00ff88; /* cria a borda do retângulo */
+    padding: 10px 15px;         /* espaço interno para não encostar na borda */
+    border-radius: 5px;         /* cantos arredondados (opcional) */
+    background-color: rgba(0, 0, 0, 0.3); /* fundo semi-transparente (opcional) */
+}
+
+/* Responsividade: telas menores */
+@media screen and (max-width: 768px) {
+    .topo {
+        flex-direction: column;  /* imagem acima do contador */
+        gap: 20px;
+    }
+
+    .imagens-pontos img {
+        width: 90%;  /* ajuste das imagens da galeria */
+    }
+}
+
+
+/* pagina principal */
+.container img {
+    display: block;
+    margin: 20px auto;
+    border: 3px solid #00ff88;
+    border-radius: 10px;
+}
+
+
+.cima {
+    display: flex;
+    justify-content: center; /* horizontal */
+    text-align: center;
+    gap: 5px; /* espaço entre os botões */
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
